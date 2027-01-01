@@ -57,7 +57,7 @@ They give a model, or a maker and a type of service, but not which exact one the
 
 | Device | What it's recognized by |
 |---|---|
-| **Your own iPhone, iPad, or Mac with Find CT open** | A code that only your own devices can put a name to |
+| **Your own iPhone, iPad, or Mac with Find CT open** | A code it sends while the app is open. Other people nearby can receive the code too, but not the name you gave the device. |
 | **TVs, speakers, headphones, and controllers that send a name** | The name they send. Two with the same name can't be told apart. |
 
 To see what a device gives away, tap it and scroll to **Identifiers**. A **Model code**, **Broadcast name**, or **Service** helps a name sync. If there's only a **Bluetooth ID**, the name can't.
