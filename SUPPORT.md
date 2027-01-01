@@ -110,14 +110,6 @@ Tap **Undo** right away, or open **Hidden** in the filter menu. The latest ones 
 2. Open Find CT on both, then tap **Settings > Sync now**.
 3. Give it a minute. iCloud decides when to deliver.
 
-### Sync without iCloud
-
-1. On one device, open **Settings > Add a device**. It shows a code.
-2. On the other, an iPhone or iPad, open **Settings > Scan a code**.
-3. If asked about finding devices on your local network, tap **Allow**.
-
-Both need to be on the same Wi-Fi with Find CT open. Don't share a picture of the code: anyone who scans it can read and change your names.
-
 ## Privacy
 
 Find CT has no accounts, ads, or tracking, and sends nothing to us. Read the [Privacy Policy](./PRIVACY_POLICY.md).
@@ -133,5 +125,7 @@ It helps to include:
 - What the app shows. **Copy all** under **Identifiers** copies the details of one device. Look it over before you send it, since it can include a device's name.
 
 Aaron Lowe
+
+[Credits](./CREDITS.md)
 
 Find CT is not affiliated with or endorsed by Apple or any other device maker.

@@ -11,10 +11,9 @@ Find CT for iPhone, iPad, and Mac has no accounts, ads, analytics, tracking, or 
 
 ## What the app uses
 
-- **Bluetooth.** The app listens to the Bluetooth signals around you, and may connect briefly to a nearby device to read its model or measure its signal.
+- **Bluetooth.** The app listens to the Bluetooth signals around you, and may connect briefly to a nearby device to read its maker and model or measure its signal.
 - **Motion and magnetic sensors** (iPhone and iPad). Used to work out which way a signal is strongest, and to sense a phone's magnets close by.
-- **Camera** (iPhone and iPad). Used only when you open **Point me to it** or scan a code. Nothing is recorded or saved.
-- **Local network.** Used only if you turn on Wi-Fi sync.
+- **Camera** (iPhone and iPad). Used only when you open **Point me to it**. Nothing is recorded or saved.
 
 ## What is stored, and where
 
@@ -22,7 +21,6 @@ The app stores the names you give, what you mark or hide, when you did it, on wh
 
 - **On your device.**
 - **In your own iCloud**, if you use it, so your devices share the same names. Apple handles this under its own privacy policy. We can't see it.
-- **On devices you add with a code.** They exchange names, hidden devices, and current signal readings directly over your Wi-Fi, encrypted. The key is kept in your keychain.
 
 ## What your device sends
 
@@ -30,7 +28,7 @@ While Find CT is open, your device broadcasts a code over Bluetooth so your othe
 
 ## Remove your data
 
-You can remove names in the app. **Settings > Turn off Wi-Fi sync** removes the key. Deleting the app removes what it stored on that device. Data kept in iCloud is managed in your iCloud settings.
+You can remove names in the app. Deleting the app removes what it stored on that device. Data kept in iCloud is managed in your iCloud settings.
 
 ## Support email
 
